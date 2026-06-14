@@ -1,0 +1,5 @@
+## Interface: 120005, 120007
+## Title: Parse Peek
+## Notes: Adds WarcraftLogs link to unit right-click menu
+## Version: 1.0
+ParsePeek.lua
